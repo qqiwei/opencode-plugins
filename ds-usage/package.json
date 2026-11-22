@@ -1,0 +1,14 @@
+{
+  "name": "opencode-ds-usage",
+  "version": "2.3.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenCode TUI DeepSeek usage: cache hit rate, official cost, statusline and /ds-usage",
+  "main": "./index.ts",
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.0.0",
+    "@opentui/core": ">=0.6.6",
+    "@opentui/solid": ">=0.6.6",
+    "solid-js": ">=1.9.0"
+  }
+}

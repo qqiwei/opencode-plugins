@@ -1,0 +1,24 @@
+# macOS / editors
+.DS_Store
+*.swp
+*~
+
+# Logs
+*.log
+
+# Node / Bun dependencies and build output
+node_modules/
+dist/
+build/
+.tsbuildinfo
+*.tsbuildinfo
+
+# Python (if a plugin adds tooling)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Local-only tool config (machine-specific paths, external build dirs)
+**/.cargo/config.toml
