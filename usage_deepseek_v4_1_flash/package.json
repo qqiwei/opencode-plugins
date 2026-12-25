@@ -1,0 +1,14 @@
+{
+  "name": "opencode-usage-deepseek-v4-1-flash",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenCode TUI DeepSeek V4.1 Flash usage: cache hit rate, DeepSeek API-key cost, statusline and /usage_deepseek_v4_1_flash",
+  "main": "./index.ts",
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.0.0",
+    "@opentui/core": ">=0.6.6",
+    "@opentui/solid": ">=0.6.6",
+    "solid-js": ">=1.9.0"
+  }
+}
